@@ -3,11 +3,72 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>site da loja</title>
 </head>
 <body>
-    <h1>site da loja</h1>
-    <p>Olá, este é o site da loja!</p>
-    
+    <header class="cabecalho">
+    <h1>site da loja de roupa</h1>
+    <h2>o site de roupa que te veste como você merece!</h2>
+     </header>
+    <main>
+        <section class="cards">
+
+            <div class="produtos">
+                <h2>camiseta</h2>
+                <p>R$ 89,99</p>
+            </div>
+
+            <div class="produtos">
+                <h2>moleton</h2>
+                <p>R$ 199,99</p>
+            </div>
+
+            <div class="produtos">
+                <h2>calça</h2>
+                <p>R$ 158,90</p>
+            </div>
+
+            <div class="produtos">
+                <h2>tenis</h2>
+                <p>R$ 299,99</p>
+            </div>
+        </section>
+    </main>
+    <section class="sobre">
+        <h2>Sobre a loja</h2>
+        <p>Nossa loja oferece produtos de estilo para pessoas que não abrem mão de qualidade</p>
+    </section>
+  <section class="entrega">
+    <h2>Calcule a entrega</h2>
+    <form>
+        <label for="cep">Digite seu CEP:</label>
+        <input type="text" id="cep" name="cep" required>
+        <button type="submit">Calcular</button>
+    </form>
+    <div id="resultado"></div>
+</section>
+<section class="contato">
+    <h2>Contato</h2>
+
+    <form>
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" required>
+
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" required></textarea>
+
+        <button type="submit">Enviar</button>
+    </form>
+
+    <p>Instagram: @siteloja</p>
+    <p>Email: siteloja@gmail.com</p>
+</section>
+<footer>
+    <p>&copy; 2026 site da loja. Todos os direitos reservados.</p>
+</footer>
 </body>
 </html>

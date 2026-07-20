@@ -1,0 +1,70 @@
+*{
+   margin: 0;
+   padding: 0; 
+}
+
+body{
+    font-family: "Times New Roman", Times, serif;
+    background-color: #dffaef;
+}
+.cabecalho{
+    background-color: #564a7c;
+    color:  #ffffff;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.cards{
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+.produtos{
+    background-color: #9f8dda;
+    width: 280px;
+    padding: 10px;
+    border: 2px solid #7565a5;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+.produtos h2{
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.produtos p{
+    font-size: 23px;
+    margin-top: 8px;
+}
+}
+.sobre h2{
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+.sobre p{
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+.entrega h2{
+    font-size: 24.5px;
+    margin-bottom: 10px;
+}
+
+.entrega form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 420px;
+}
+.sobre,
+.entrega,
+.contato{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    text-align: center;
+}
