@@ -17,11 +17,13 @@ body{
 }
 
 .cards{
-    display: flex;
-    justify-content: center;
-    padding: 20px 40px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
     gap: 25px;
-    flex-wrap: wrap;
+    justify-items: center;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 20px;
 }
 .titulo-produtos{
     text-align: center;
@@ -31,8 +33,8 @@ body{
 }
 .produtos{
     background-color: #9f8dda;
-    width: 280px;
-    padding: 10px;
+    width: 320px;
+    padding: 15x;
     border: 2px solid #7565a5;
     border-radius: 20px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
@@ -45,6 +47,13 @@ body{
 .produtos p{
     font-size: 23px;
     margin-top: 8px;
+}
+.produtos img{
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+    border-radius: 15px;
+    margin: 10px 0; 
 }
 
 .sobre p{
@@ -198,4 +207,9 @@ footer{
     font-size: 15px;
     cursor: pointer;
     margin-top: 8px;
+}
+#resultado{
+    margin-top: 20px;
+    text-align: center;
+    font-size: 18px;
 }
