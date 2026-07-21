@@ -8,10 +8,13 @@
 </head>
 <body>
     <header class="cabecalho">
-    <h1>site da loja de roupa</h1>
-    <h2>o site de roupa que te veste como você merece!</h2>
-     </header>
+            <h1>BEurban</h1>
+            <h2>O seu estilo urbano</h2>
+            <button id="sobre-colecao">Conheça a Coleção</button>
+    </header>
     <main>
+        <h2 class="titulo-produtos">Nossa Coleção</h2>
+
         <section class="cards">
 
             <div class="produtos">
@@ -51,7 +54,7 @@
 <section class="contato">
     <h2>Contato</h2>
 
-    <form>
+    <form id="formCep">
         <label for="nome">Nome:</label>
         <input type="text" id="nome" required>
 
@@ -67,8 +70,19 @@
     <p>Instagram: @siteloja</p>
     <p>Email: siteloja@gmail.com</p>
 </section>
+<div id="colecao" class="colecao">
+    <div class="modal-conteudo">
+        <h2>Nossa Coleção: cityflow</h2>
+
+        <p>
+            Nossa coleção chamada cityflow é baseada em streetwear e o dia a dia urbano. Pensamos em combinar o estilo autêntico com cores e formas expressivas, junto do conforto e tecidos de qualidade. Sinta-se confortável para viver o seu estilo com BEurban. 
+        </p>
+        <button id="fecharModal">Fechar</button>
+    </div>
+</div>
 <footer>
     <p>&copy; 2026 site da loja. Todos os direitos reservados.</p>
 </footer>
+    <script src="script.js"></script>
 </body>
 </html>
